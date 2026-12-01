@@ -1,0 +1,711 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#ffe0ed">
+    <title>For My Favorite Girl 💗</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #ffe0ed, #fff0f6, #ffc8df);
+            color: #a13f70;
+            overflow-x: hidden;
+            min-height: 100vh;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            background-image: radial-gradient(#ff8fbd 1px, transparent 1px);
+            background-size: 23px 23px;
+            opacity: .25;
+            z-index: 0;
+        }
+
+        .container {
+            width: min(850px, 92%);
+            margin: auto;
+            padding: 45px 0;
+            position: relative;
+            z-index: 1;
+        }
+
+        header {
+            text-align: center;
+            padding: 30px 10px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #fff9fc;
+            padding: 9px 18px;
+            border-radius: 30px;
+            font-size: 11px;
+            letter-spacing: 2px;
+            border: 1px solid #ffc1d9;
+        }
+
+        h1 {
+            font-family: 'Pacifico', cursive;
+            font-size: clamp(38px, 8vw, 65px);
+            font-weight: 400;
+            color: #e94f91;
+            margin: 20px 0;
+            text-shadow: 3px 4px white;
+        }
+
+        header p {
+            line-height: 1.9;
+            font-size: 14px;
+        }
+
+        .card {
+            background: #ffffffdc;
+            border: 1px solid #ffc7dd;
+            border-radius: 25px;
+            padding: 28px;
+            margin: 23px 0;
+            box-shadow: 0 12px 35px #d94c8d20;
+        }
+
+        h2 {
+            font-family: 'Pacifico', cursive;
+            font-weight: 400;
+            color: #e65394;
+            font-size: 27px;
+            margin-bottom: 15px;
+        }
+
+        p {
+            font-size: 14px;
+            line-height: 2;
+        }
+
+        strong {
+            color: #e65394;
+        }
+
+        .center {
+            text-align: center;
+        }
+
+        .heart {
+            display: inline-block;
+            animation: beat 1s infinite;
+        }
+
+        @keyframes beat {
+            50% {
+                transform: scale(1.3);
+            }
+        }
+
+        /* MUSIC CD */
+        .music {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .cd-area {
+            min-width: 160px;
+            text-align: center;
+        }
+
+        .cd {
+            width: 145px;
+            height: 145px;
+            border-radius: 50%;
+            border: 8px solid white;
+            background: repeating-conic-gradient(
+                #f7b5d0 0deg 12deg,
+                #ffe7f0 12deg 24deg,
+                #e8a6c6 24deg 30deg
+            );
+            box-shadow: 0 8px 25px #c54b8344;
+            position: relative;
+            margin: auto;
+            animation: spin 3s linear infinite;
+        }
+
+        .cd::before {
+            content: "";
+            position: absolute;
+            inset: 40px;
+            border-radius: 50%;
+            background: radial-gradient(
+                circle,
+                #fff 0 10%,
+                #f48db7 12% 25%,
+                #ffe0ed 27%
+            );
+            border: 3px solid white;
+        }
+
+        .cd::after {
+            content: "♥";
+            position: absolute;
+            inset: 0;
+            display: grid;
+            place-items: center;
+            color: #d84989;
+            font-size: 20px;
+        }
+
+        @keyframes spin {
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        .cd-hint {
+            font-size: 11px;
+            margin-top: 12px;
+        }
+
+        audio {
+            width: 100%;
+            margin-top: 15px;
+        }
+
+        .music-status {
+            display: block;
+            margin-top: 8px;
+            font-size: 11px;
+            color: #bd6890;
+        }
+
+        .btn {
+            border: none;
+            background: linear-gradient(135deg, #ff91bd, #e94f91);
+            color: white;
+            padding: 13px 23px;
+            border-radius: 30px;
+            font-family: 'Poppins', sans-serif;
+            font-weight: 600;
+            cursor: pointer;
+            box-shadow: 0 7px 15px #e94f9133;
+            transition: .2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-3px);
+        }
+
+        .btn:active {
+            transform: scale(.97);
+        }
+
+        /* PHOTO */
+        .photo {
+            max-width: 350px;
+            margin: 20px auto;
+            background: white;
+            padding: 12px 12px 40px;
+            transform: rotate(-2deg);
+            box-shadow: 0 8px 25px #b94c7c33;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            display: block;
+        }
+
+        .photo .caption {
+            font-family: 'Pacifico', cursive;
+            color: #d94f8c;
+            margin-top: 12px;
+            font-size: 18px;
+        }
+
+        /* LETTER */
+        .letter {
+            display: none;
+            background: #fff0f6;
+            border: 1px dashed #ed91b6;
+            border-radius: 18px;
+            padding: 22px;
+            margin-top: 18px;
+            white-space: pre-line;
+            text-align: left;
+            line-height: 2;
+            font-size: 13px;
+        }
+
+        .letter.show {
+            display: block;
+            animation: appear .4s;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+
+            to {
+                opacity: 1;
+                transform: none;
+            }
+        }
+
+        /* FLOATING HEARTS */
+        .floating {
+            position: fixed;
+            bottom: -40px;
+            pointer-events: none;
+            animation: floatUp linear forwards;
+            z-index: 0;
+        }
+
+        @keyframes floatUp {
+            to {
+                transform: translateY(-110vh) rotate(35deg);
+                opacity: 0;
+            }
+        }
+
+        /* SURPRISE POPUP */
+        .overlay {
+            position: fixed;
+            inset: 0;
+            background: #57233d99;
+            display: none;
+            place-items: center;
+            padding: 20px;
+            z-index: 10;
+        }
+
+        .overlay.show {
+            display: grid;
+        }
+
+        .popup {
+            background: #fff6fa;
+            border-radius: 25px;
+            padding: 32px;
+            text-align: center;
+            max-width: 400px;
+            width: 100%;
+            border: 2px solid #ffc4dc;
+            animation: appear .3s;
+        }
+
+        .popup .big {
+            font-size: 55px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 12px;
+            padding: 25px;
+            color: #bd6890;
+        }
+
+        @media (max-width: 600px) {
+            .music {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .cd {
+                width: 135px;
+                height: 135px;
+            }
+
+            .card {
+                padding: 22px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <span class="tag">A LITTLE SURPRISE FOR YOU 💌</span>
+
+            <h1>Hai, Sayangkuuu! 💗</h1>
+
+            <p>
+                Kalau aku belum bisa memeluk kamu secara langsung,<br>
+                biar halaman kecil ini yang mengirimkan pelukanku dari jauh.
+                <br>
+                Love you always, cantikkuu! ♡
+            </p>
+        </header>
+
+        <section class="card">
+            <h2>Untuk Analis Lab Kesayanganku 🌷</h2>
+
+            <p>
+                Sayanggg, aku tahu akhir-akhir ini sayanggg lagi banyak aktivitas
+                dan mungkin capek banget. Apalagi masih ada jadwal MCU
+                yang cukup padat.
+
+                <br><br>
+
+                Aku cuma mau bilang
+                <strong>SEMANGAT YA, CINTAKUUU!</strong> 💗
+
+                Semoga semuanya berjalan lancar, dimudahkan dari awal sampai selesai,
+                dan sayanggg selalu diberi tenaga serta hati yang tenang.
+
+                <br><br>
+
+                Jangan lupa makan, minum yang cukup, dan istirahat kalau ada kesempatan.
+                Sayanggg nggak harus selalu kuat setiap saat, ya.
+                Kalau capek, boleh istirahat. Jangan terlalu keras sama diri sendiri.
+
+                <br><br>
+
+                Aku bangga sama kamu sayanggg, bukan cuma karena pekerjaan yang sayangg lakukan,
+                tapi juga karena sayangg selalu berusaha sebaik mungkin.
+
+                <br><br>
+
+                Walaupun kita lagi berjauhan, ada aku di sini yang selalu
+                mendoakan kamu, mendukung kamu, dan sayang banget sama kamu cintaaa.
+
+                <span class="heart">💗</span>
+            </p>
+        </section>
+
+        <!-- MUSIC -->
+        <section class="card">
+            <div class="music">
+
+                <div class="cd-area">
+                    <div class="cd" id="cd"></div>
+                    <div class="cd-hint">A LITTLE MUSIC FOR YOU ♡</div>
+                </div>
+
+                <div>
+                    <h2>A song for you 🎧</h2>
+
+                    <p>
+                        Ini salah satu lagu kesukaan sayangg,
+                        Semoga lagu ini bisa nemenin hari-harimu,
+                        seperti aku yang selalu ingin ada di sampingmu.
+
+                        <br><br>
+
+                        Bayangin aku lagi meluk kamu erat-erat dari jauh. 💗
+                    </p>
+
+                    <audio id="song" autoplay loop preload="auto" controls>
+                        <source src="lagu-kita.mp3" type="audio/mpeg">
+                        Browser kamu tidak mendukung pemutar audio.
+                    </audio>
+
+                    <small class="music-status" id="musicStatus">
+                        Sedang mencoba memutar lagu untukmu ♡
+                    </small>
+
+                    <br><br>
+
+                    <button class="btn" id="playBtn" type="button">
+                        ▶ Putar lagu untukku 💗
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PHOTO -->
+        <section class="card center">
+            <h2>My Favorite Person 📸</h2>
+
+            <p>Foto seseorang yang selalu berhasil bikin aku senyum.</p>
+
+            <div class="photo">
+                <img
+                    src="foto-kita.jpg"
+                    alt="Foto kita"
+                    onerror="this.onerror=null; this.src='https://placehold.co/600x600/ffe0ed/e94f91?text=Our+Lovely+Memory';"
+                >
+
+                <div class="caption">My favorite human ♡</div>
+            </div>
+        </section>
+
+        <!-- SECRET LETTER -->
+        <section class="card center">
+            <h2>Surat kecil untukmu 💌</h2>
+
+            <p>Ada sesuatu yang pengin aku sampaikan dari hati.</p>
+
+            <br>
+
+            <button class="btn" id="letterBtn" type="button">
+                Buka surat rahasia ♡
+            </button>
+
+            <div class="letter" id="letter">
+Untuk perempuan kesayanganku,
+
+Kalau hari ini dan hari yang lain terasa panjang, jalanin satu per satu, ya.
+Nggak perlu memikirkan semuanya sekaligus.
+
+Semoga setiap urusan sayangg diberi kelancaran dan setiap lelahmu
+segera terbayar dengan hal-hal baik.
+
+Maaf aku belum bisa ada di sana untuk menyambut sayangg pulang,
+menyiapkan minum, atau memeluk sayangg saat sayangg capeee.
+
+Tapi kapan pun sayangg butuh tempat cerita,
+aku selalu mau mendengarkan.
+
+Jarak memang bikin kita belum bisa saling menggenggam setiap hari,
+tapi nggak pernah bikin rasa sayangku berkurang.
+
+Aku selalu memilih kamu, hari ini, besok, dan seterusnya.
+
+I LOVE YOU MORE THAN WORDS CAN SAY. 💗
+
+— seseorang yang selalu kangen kamu
+            </div>
+        </section>
+
+        <!-- SURPRISE -->
+        <section class="card center">
+            <h2>One last surprise... 🥺</h2>
+
+            <p>
+                Kalau sayangg udahh selesai bacaa semuanya,
+                pencet tombol ini untuk menerima pelukan jarak jauh.
+            </p>
+
+            <br>
+
+            <button class="btn" id="surpriseBtn" type="button">
+                KLIK UNTUK PELUKAN 💗
+            </button>
+        </section>
+
+        <footer>
+            Made with all my love, just for you ♡
+            <br>
+            Jangan lupa senyum hari ini, sayang.
+        </footer>
+
+    </div>
+
+    <!-- POPUP PELUKAN -->
+    <div class="overlay" id="overlay">
+        <div class="popup">
+
+            <div class="big">💗🧸💗</div>
+
+            <h2>HUGGGGG!</h2>
+
+            <p>
+                Peluk jauhhh yang erat buat sayangg!
+                Semangattt sayangku.
+                sayanggg hebat, sayanggg berharga, dan sayanggg nggak sendirian.
+
+                <br><br>
+
+                Loveee Youu And Alwayss Sayangg! 😚💗
+            </p>
+
+            <br>
+
+            <button class="btn" id="closeBtn" type="button">
+                Loveee Youu Moreee ♡
+            </button>
+
+        </div>
+    </div>
+
+    <script>
+        // ==================================
+        // MUSIC PLAYER
+        // ==================================
+
+        const cd = document.getElementById('cd');
+        const song = document.getElementById('song');
+        const playBtn = document.getElementById('playBtn');
+        const musicStatus = document.getElementById('musicStatus');
+
+        // CD selalu berputar melalui CSS
+        async function startMusic() {
+            try {
+                await song.play();
+
+                musicStatus.textContent = "Lagu sedang diputar untukmu 💗";
+                playBtn.textContent = "♫ Lagu sedang diputar";
+
+                return true;
+
+            } catch (error) {
+                console.log("Autoplay belum diizinkan browser:", error);
+
+                musicStatus.textContent =
+                    "Klik tombol di bawah untuk memulai lagu ♡";
+
+                playBtn.textContent = "▶ Putar lagu untukku 💗";
+
+                return false;
+            }
+        }
+
+        // Coba autoplay saat halaman selesai dimuat
+        window.addEventListener('load', () => {
+            startMusic();
+        });
+
+        // Tombol pemutar musik
+        playBtn.addEventListener('click', () => {
+            if (song.paused) {
+                startMusic();
+            } else {
+                song.pause();
+                playBtn.textContent = "▶ Putar lagu untukku 💗";
+                musicStatus.textContent = "Lagu dijeda ♡";
+            }
+        });
+
+        // Coba mulai musik setelah interaksi pertama
+        async function startAfterInteraction() {
+            if (song.paused) {
+                const success = await startMusic();
+
+                if (success) {
+                    document.removeEventListener(
+                        'pointerdown',
+                        startAfterInteraction
+                    );
+
+                    document.removeEventListener(
+                        'keydown',
+                        startAfterInteraction
+                    );
+                }
+            }
+        }
+
+        document.addEventListener(
+            'pointerdown',
+            startAfterInteraction
+        );
+
+        document.addEventListener(
+            'keydown',
+            startAfterInteraction
+        );
+
+        // Perbarui status ketika audio selesai atau dijeda
+        song.addEventListener('pause', () => {
+            if (!song.ended) {
+                playBtn.textContent = "▶ Putar lagu untukku 💗";
+            }
+        });
+
+        song.addEventListener('play', () => {
+            playBtn.textContent = "♫ Lagu sedang diputar";
+            musicStatus.textContent = "Lagu sedang diputar untukmu 💗";
+        });
+
+        song.addEventListener('error', () => {
+            musicStatus.textContent =
+                "File lagu tidak ditemukan. Periksa nama lagu-kita.mp3";
+        });
+
+
+        // ==================================
+        // SECRET LETTER
+        // ==================================
+
+        const letterBtn = document.getElementById('letterBtn');
+        const letter = document.getElementById('letter');
+
+        letterBtn.addEventListener('click', () => {
+            letter.classList.toggle('show');
+
+            letterBtn.textContent =
+                letter.classList.contains('show')
+                    ? 'Tutup surat ♡'
+                    : 'Buka surat rahasia ♡';
+        });
+
+
+        // ==================================
+        // SURPRISE POPUP
+        // ==================================
+
+        const overlay = document.getElementById('overlay');
+        const surpriseBtn = document.getElementById('surpriseBtn');
+        const closeBtn = document.getElementById('closeBtn');
+
+        surpriseBtn.addEventListener('click', () => {
+            overlay.classList.add('show');
+        });
+
+        closeBtn.addEventListener('click', () => {
+            overlay.classList.remove('show');
+        });
+
+        // Tutup popup jika area luar diklik
+        overlay.addEventListener('click', (event) => {
+            if (event.target === overlay) {
+                overlay.classList.remove('show');
+            }
+        });
+
+        // Tutup popup dengan tombol Escape
+        document.addEventListener('keydown', (event) => {
+            if (event.key === 'Escape') {
+                overlay.classList.remove('show');
+            }
+        });
+
+
+        // ==================================
+        // FLOATING HEARTS
+        // ==================================
+
+        function makeHeart() {
+            const h = document.createElement('div');
+
+            h.className = 'floating';
+
+            h.textContent = ['💗', '💕', '💖', '🌸', '🎀'][
+                Math.floor(Math.random() * 5)
+            ];
+
+            h.style.left = Math.random() * 100 + 'vw';
+            h.style.fontSize = (15 + Math.random() * 20) + 'px';
+            h.style.animationDuration = (7 + Math.random() * 7) + 's';
+
+            document.body.appendChild(h);
+
+            setTimeout(() => {
+                h.remove();
+            }, 15000);
+        }
+
+        setInterval(makeHeart, 800);
+    </script>
+
+</body>
+</html>
